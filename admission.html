@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="eg">
+<head>
+    <meta charset = "UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission | Kings Valley School</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <header>
+        <h1>Kings Valley School</h1>
+        <p>Knowledge, Discipline and Excellence</p>
+    </header>
+
+    <main>
+        <h3>Admission Application</h2>
+        <p>Complete the form below to apply for admission.</p>
+   
+
+    <form id="admissionForm">
+        <label for="studentName">Student's Full Name</label>
+        <input type="text" id="studentName" name="studentName" required>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+        <label for="parentname">Parent/Guardian's Name</label>
+        <input type="text" id="parentname" name="parentname" required>
+
+        <label for="phone">Parent/Guardian's Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <button type="submit">Submit Application</button>
+    </form>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="admission.js"></script>
+    
+</body>
+</html>
